@@ -41,10 +41,12 @@ export default function Footer() {
         </div>
 
         <div className="space-y-4">
-          <h4 className="text-xs uppercase tracking-widest text-neutral-400 font-semibold">Demo Info</h4>
-          <p className="text-neutral-500 text-xs leading-relaxed font-light">
-            Website ini dikembangkan menggunakan <b>React JS</b> dan <b>Tailwind CSS</b> sebagai purwarupa demo interaktif untuk pemilik hotel.
-          </p>
+          <h4 className="text-xs uppercase tracking-widest text-neutral-400 font-semibold">Jam Operasional</h4>
+          <ul className="space-y-2 text-xs text-neutral-500 font-light">
+            <li>Senin – Jumat: 08.00 – 22.00</li>
+            <li>Sabtu – Minggu: 07.00 – 23.00</li>
+            <li>Hari Libur: 08.00 – 21.00</li>
+          </ul>
         </div>
       </div>
 
